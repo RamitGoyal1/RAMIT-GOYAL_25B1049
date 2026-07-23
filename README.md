@@ -35,7 +35,7 @@ quant-regime-allocation/
 ├── main.py                       # Single self-contained execution script
 ├── README.md                     # Project documentation & metrics
 └── requirements.txt              # Project dependencies
-
+```
 To run :
 ```bash
 pip install -r requirements.txt
